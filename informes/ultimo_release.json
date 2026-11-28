@@ -1,16 +1,16 @@
 {
-  "tag": "internacional-2026-11-20",
-  "titulo": "El S&P 500 retrocedió (-8.6%) en una semana de aversión al riesgo generalizada",
+  "tag": "internacional-2026-11-27",
+  "titulo": "El S&P 500 avanzó (+5.6%) en una semana de apetito por riesgo amplio",
   "claves": [
-    "S&P 500: -8.6% en la semana, cierre en 6,910.",
-    "VIX en 35.9 (+86.0% en la semana).",
-    "Sector líder: Consumo básico (-2.0%); más rezagado: Tecnología (-12.5%).",
-    "Dólar (índice sintético): se fortaleció 0.7%.",
-    "Tasa 10Y: 5.04% (-11 pb en la semana).",
-    "Volumen SPY vs. promedio 4 semanas: +79.1%.",
-    "Amplitud: 28 suben, 459 bajan, 10 planos de 497 componentes (6% en positivo)."
+    "S&P 500: +5.6% en la semana, cierre en 7,297.",
+    "VIX en 23.8 (-33.7% en la semana).",
+    "Sector líder: Materiales (+7.9%); más rezagado: Energía (+1.9%).",
+    "Dólar (índice sintético): se debilitó 0.2%.",
+    "Tasa 10Y: 4.85% (-7 pb en la semana).",
+    "Volumen SPY vs. promedio 4 semanas: +14.1%.",
+    "Amplitud: 472 suben, 18 bajan, 6 planos de 496 componentes (95% en positivo)."
   ],
-  "url": "https://alphainvestment.github.io/Internacional/informes/2026-11-20.html",
-  "lunes": "2026-11-16",
-  "viernes": "2026-11-20"
+  "url": "https://alphainvestment.github.io/Internacional/informes/2026-11-27.html",
+  "lunes": "2026-11-23",
+  "viernes": "2026-11-27"
 }
