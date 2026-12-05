@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El S&P 500 retrocedió (+0.0%) en una semana de semana de consolidación — INFORME SEMANAL DE MERCADO — INTERNACIONAL</title>
+<style>
+:root {
+  --navy: #16233b;
+  --navy-light: #7fa6e0;
+  --verde: #2ecf82;
+  --rojo: #ff6b6f;
+  --gris-borde: rgba(255,255,255,0.10);
+  --gris-texto: #96a2b8;
+  --gris-fondo: #16202e;
+  --bg: #0c1420;
+  --bg-cabecera: #0a1220;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  color: #e6ebf3;
+  background: var(--bg);
+  line-height: 1.5;
+}
+a { color: var(--navy-light); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+header.cabecera {
+  background: var(--bg-cabecera);
+  color: #fff;
+  padding: 28px 0 24px;
+  border-bottom: 1px solid var(--gris-borde);
+}
+.kicker {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #aebcd6;
+  margin: 0 0 10px;
+}
+.rango-fechas {
+  font-size: 13px;
+  color: #c7d2e6;
+  margin: 4px 0 18px;
+}
+h1.titulo-informe {
+  font-size: clamp(20px, 4vw, 30px);
+  line-height: 1.25;
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+p.bajada {
+  font-size: 15px;
+  color: #dbe3f0;
+  margin: 0;
+  max-width: 720px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+.card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 6px;
+  padding: 10px 14px;
+  min-width: 130px;
+  flex: 1 1 130px;
+}
+.card .label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #aebcd6;
+  margin-bottom: 4px;
+}
+.card .valor {
+  font-size: 18px;
+  font-weight: 600;
+}
+main { padding: 30px 0 10px; }
+section.seccion { margin-bottom: 40px; }
+.num-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.num-badge .barra {
+  width: 26px;
+  height: 4px;
+  background: var(--navy-light);
+  border-radius: 2px;
+}
+.num-badge .num {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--gris-texto);
+  font-weight: 600;
+}
+h2.titulo-seccion {
+  font-size: 19px;
+  color: var(--navy-light);
+  margin: 0 0 14px;
+}
+p.parrafo { margin: 0 0 12px; font-size: 14.5px; color: #c6cede; }
+p.parrafo.lectura { color: #96a2b8; font-style: italic; }
+.positivo { color: var(--verde); font-weight: 600; }
+.negativo { color: var(--rojo); font-weight: 600; }
+.tabla-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  margin-bottom: 10px;
+}
+th {
+  text-align: left;
+  color: var(--navy-light);
+  border-bottom: 2px solid var(--navy-light);
+  padding: 8px 10px;
+  white-space: nowrap;
+}
+td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--gris-borde);
+  white-space: nowrap;
+}
+tbody tr:nth-child(even) { background: var(--gris-fondo); }
+.barra-fila {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+}
+.barra-fila .etiqueta {
+  width: 130px;
+  flex-shrink: 0;
+  font-size: 13px;
+}
+.barra-fila .pista {
+  flex: 1;
+  background: var(--gris-fondo);
+  border-radius: 3px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+}
+.barra-fila .relleno {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+}
+.barra-fila .relleno.pos { background: var(--verde); }
+.barra-fila .relleno.neg { background: var(--rojo); }
+.barra-fila .valor {
+  width: 64px;
+  text-align: right;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+ul.claves { margin: 0; padding-left: 20px; }
+ul.claves li { margin-bottom: 7px; font-size: 14.5px; }
+.stats-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0 18px;
+}
+.stat {
+  background: var(--gris-fondo);
+  border: 1px solid var(--gris-borde);
+  border-radius: 6px;
+  padding: 10px 14px;
+  min-width: 150px;
+  flex: 1 1 150px;
+}
+.stat .label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gris-texto);
+  margin-bottom: 4px;
+}
+.stat .valor { font-size: 17px; font-weight: 600; color: #e6ebf3; }
+.histograma {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin: 18px 0 8px;
+}
+.histograma .barra-vert {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.histograma .conteo { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.histograma .columna { width: 100%; max-width: 46px; border-radius: 3px 3px 0 0; min-height: 3px; }
+.histograma .columna.pos { background: var(--verde); }
+.histograma .columna.neg { background: var(--rojo); }
+.histograma .etiqueta {
+  font-size: 10.5px;
+  color: var(--gris-texto);
+  margin-top: 6px;
+  text-align: center;
+  line-height: 1.25;
+}
+h3.subtitulo { font-size: 14.5px; color: var(--navy-light); margin: 18px 0 8px; }
+.balance-bloque {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 10px 0 18px;
+}
+.balance-pista {
+  flex: 1;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--rojo), var(--gris-fondo) 50%, var(--verde));
+  position: relative;
+}
+.balance-marca {
+  position: absolute;
+  top: -4px;
+  width: 4px;
+  height: 18px;
+  background: #e6ebf3;
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+.balance-valor { font-size: 16px; font-weight: 700; color: var(--navy-light); width: 60px; text-align: right; }
+.seccion-no-disp {
+  color: var(--gris-texto);
+  font-style: italic;
+  font-size: 14px;
+  padding: 14px;
+  background: var(--gris-fondo);
+  border-radius: 6px;
+}
+footer {
+  border-top: 1px solid var(--gris-borde);
+  padding: 20px 0 40px;
+  color: var(--gris-texto);
+  font-size: 12.5px;
+}
+footer .disclaimer { margin-top: 6px; }
+.lista-informes { list-style: none; margin: 0; padding: 0; }
+.lista-informes li {
+  border-bottom: 1px solid var(--gris-borde);
+  padding: 16px 0;
+}
+.lista-informes .fecha-item {
+  font-size: 12px;
+  color: var(--gris-texto);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+}
+.lista-informes a.titulo-item {
+  font-size: 16px;
+  color: var(--navy-light);
+  text-decoration: none;
+  font-weight: 600;
+}
+.lista-informes a.titulo-item:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .cards { gap: 8px; }
+  .card { min-width: 120px; }
+  .barra-fila .etiqueta { width: 92px; font-size: 12px; }
+  h1.titulo-informe { font-size: 21px; }
+}
+</style>
+</head>
+<body>
+<header class="cabecera">
+  <div class="wrap">
+    <p class="kicker">INFORME SEMANAL DE MERCADO — INTERNACIONAL</p>
+    <p class="rango-fechas">Semana del 30 nov 2026 al 4 dic 2026 &middot; Publicado 5 dic 2026</p>
+    <h1 class="titulo-informe">El S&P 500 retrocedió (+0.0%) en una semana de semana de consolidación</h1>
+    <p class="bajada">8 de 11 sectores en positivo, liderados por Industrial (+3.1%); el dólar se fortaleció 1.2% frente a las majors.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="label">S&amp;P 500</div>
+        <div class="valor negativo">+0.0%</div>
+      </div>
+      <div class="card">
+        <div class="label">VIX</div>
+        <div class="valor">21.7 <span class="negativo" style="font-size:13px;">(-9.0%)</span></div>
+      </div>
+      <div class="card">
+        <div class="label">Dólar (índice sintético)</div>
+        <div class="valor positivo">+1.2%</div>
+      </div>
+      <div class="card">
+        <div class="label">Mejor sector</div>
+        <div class="valor positivo">Industrial +3.1%</div>
+      </div>
+      <div class="card">
+        <div class="label">Peor sector</div>
+        <div class="valor negativo">Financiero -1.2%</div>
+      </div>
+      <div class="card">
+        <div class="label">Spread cíclicos−defensivos</div>
+        <div class="valor negativo">-0.1%</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="seccion" id="resumen">
+    <div class="num-badge"><span class="barra"></span><span class="num">01</span></div>
+    <h2 class="titulo-seccion">Resumen ejecutivo</h2>
+
+    <div class="balance-bloque">
+      <span style="font-size:13px;color:var(--gris-texto);white-space:nowrap;">Balance de la semana</span>
+      <div class="balance-pista">
+        <div class="balance-marca" style="left:55.5%;"></div>
+      </div>
+      <span class="balance-valor">+11</span>
+    </div>
+
+    <p class="parrafo">El S&P 500 retrocedió +0.0% en la semana, cerrando en 7,297 puntos, en un contexto de semana de consolidación. El VIX bajó 9.0% y cerró en 21.7. La amplitud de mercado fue de 52% de componentes del S&P 500 en positivo.</p>
+    <p class="parrafo">La rotación sectorial mostró 8 de 11 sectores en terreno positivo. Industrial lideró con +3.1%, mientras que Financiero fue el más rezagado con -1.2%. El spread cíclicos-defensivos quedó a favor de los defensivos (-0.1%).</p>
+    <p class="parrafo">En el frente macro, el dólar se fortaleció 1.2% frente a una canasta de majors; la tasa a 10 años subió 14 pb hasta 5.08%; el oro +3.9%; el WTI +0.1%; Bitcoin -24.2%.</p>
+    <p class="parrafo">La participación fue amplia y con apetito por beta: el equiponderado superó al índice cap-ponderado y los nombres de alta beta superaron a los defensivos de baja volatilidad.</p>
+
+    <h2 class="titulo-seccion" style="margin-top:22px;font-size:16px;">Claves de la semana</h2>
+    <ul class="claves">
+      <li>S&P 500: +0.0% en la semana, cierre en 7,297.</li>
+      <li>VIX en 21.7 (-9.0% en la semana).</li>
+      <li>Sector líder: Industrial (+3.1%); más rezagado: Financiero (-1.2%).</li>
+      <li>Dólar (índice sintético): se fortaleció 1.2%.</li>
+      <li>Tasa 10Y: 5.08% (+14 pb en la semana).</li>
+      <li>Volumen SPY vs. promedio 4 semanas: -29.5%.</li>
+      <li>Amplitud: 257 suben, 200 bajan, 38 planos de 495 componentes (52% en positivo).</li>
+    </ul>
+  </section>
+
+  <section class="seccion" id="panorama">
+    <div class="num-badge"><span class="barra"></span><span class="num">02</span></div>
+    <h2 class="titulo-seccion">Panorama de mercado</h2>
+    <div class="tabla-wrap">
+      <table>
+        <thead>
+          <tr><th>Índice</th><th>Cierre</th><th>Var. semanal</th><th>Mejor sesión</th><th>Peor sesión</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>S&P 500</td>
+            <td>7,297.07</td>
+            <td class="negativo">+0.0%</td>
+            <td class="positivo">1 dic 2026 (+0.8%)</td>
+            <td class="negativo">4 dic 2026 (-1.5%)</td>
+          </tr>
+          <tr>
+            <td>Nasdaq Composite</td>
+            <td>24,186.78</td>
+            <td class="positivo">+0.2%</td>
+            <td class="positivo">30 nov 2026 (+1.4%)</td>
+            <td class="negativo">4 dic 2026 (-2.4%)</td>
+          </tr>
+          <tr>
+            <td>Dow Jones Industrial Average</td>
+            <td>50,760.79</td>
+            <td class="negativo">+0.0%</td>
+            <td class="positivo">2 dic 2026 (+0.6%)</td>
+            <td class="negativo">4 dic 2026 (-0.8%)</td>
+          </tr>
+          <tr>
+            <td>Russell 2000</td>
+            <td>2,772.91</td>
+            <td class="positivo">+0.8%</td>
+            <td class="positivo">2 dic 2026 (+0.5%)</td>
+            <td class="negativo">4 dic 2026 (-0.2%)</td>
+          </tr>
+          <tr>
+            <td>VIX</td>
+            <td>21.67</td>
+            <td class="negativo">-9.0%</td>
+            <td class="positivo">4 dic 2026 (+17.4%)</td>
+            <td class="negativo">1 dic 2026 (-12.3%)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="parrafo lectura">Russell 2000 lideró entre los principales índices (+0.8%); Dow Jones Industrial Average quedó más rezagado (+0.0%). La fuerte caída del VIX confirma una compresión marcada de la volatilidad implícita.</p>
+  </section>
+
+  <section class="seccion" id="sectores">
+    <div class="num-badge"><span class="barra"></span><span class="num">03</span></div>
+    <h2 class="titulo-seccion">Rotación sectorial</h2>
+    <p class="parrafo">8 de 11 sectores en positivo. Promedio cíclicos: +0.6% &middot; Promedio defensivos: +0.7%.</p>
+    <div class="barra-fila">
+      <span class="etiqueta">Industrial (XLI)</span>
+      <span class="pista"><span class="relleno pos" style="width:100.0%;"></span></span>
+      <span class="valor positivo">+3.1%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Energía (XLE)</span>
+      <span class="pista"><span class="relleno pos" style="width:65.4%;"></span></span>
+      <span class="valor positivo">+2.0%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Utilities (XLU)</span>
+      <span class="pista"><span class="relleno pos" style="width:50.6%;"></span></span>
+      <span class="valor positivo">+1.6%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Materiales (XLB)</span>
+      <span class="pista"><span class="relleno pos" style="width:27.4%;"></span></span>
+      <span class="valor positivo">+0.8%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Salud (XLV)</span>
+      <span class="pista"><span class="relleno pos" style="width:20.8%;"></span></span>
+      <span class="valor positivo">+0.6%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Comunicaciones (XLC)</span>
+      <span class="pista"><span class="relleno pos" style="width:16.6%;"></span></span>
+      <span class="valor positivo">+0.5%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Real Estate (XLRE)</span>
+      <span class="pista"><span class="relleno pos" style="width:16.2%;"></span></span>
+      <span class="valor positivo">+0.5%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Tecnología (XLK)</span>
+      <span class="pista"><span class="relleno pos" style="width:13.4%;"></span></span>
+      <span class="valor positivo">+0.4%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Consumo discrecional (XLY)</span>
+      <span class="pista"><span class="relleno neg" style="width:0.5%;"></span></span>
+      <span class="valor negativo">+0.0%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Consumo básico (XLP)</span>
+      <span class="pista"><span class="relleno neg" style="width:2.1%;"></span></span>
+      <span class="valor negativo">-0.1%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Financiero (XLF)</span>
+      <span class="pista"><span class="relleno neg" style="width:40.4%;"></span></span>
+      <span class="valor negativo">-1.2%</span>
+    </div>
+    <p class="parrafo lectura" style="margin-top:10px;">Cíclicos y defensivos se movieron de forma pareja, sin una rotación clara en ninguna dirección.</p>
+  </section>
+
+  <section class="seccion" id="macro">
+    <div class="num-badge"><span class="barra"></span><span class="num">04</span></div>
+    <h2 class="titulo-seccion">Divisas y macro global</h2>
+    <div class="tabla-wrap">
+      <table>
+        <thead>
+          <tr><th>Divisa</th><th>Cierre (par)</th><th>Var. semanal (divisa)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Euro</td>
+            <td>1.0813</td>
+            <td class="negativo">-1.4%</td>
+          </tr>
+          <tr>
+            <td>Libra esterlina</td>
+            <td>1.2966</td>
+            <td class="negativo">-1.1%</td>
+          </tr>
+          <tr>
+            <td>Yen japonés</td>
+            <td>160.9350</td>
+            <td class="negativo">-1.0%</td>
+          </tr>
+          <tr>
+            <td>Franco suizo</td>
+            <td>0.8529</td>
+            <td class="negativo">-2.2%</td>
+          </tr>
+          <tr>
+            <td>Dólar australiano</td>
+            <td>0.6620</td>
+            <td class="negativo">-0.2%</td>
+          </tr>
+          <tr>
+            <td>Dólar canadiense</td>
+            <td>1.4273</td>
+            <td class="negativo">-0.2%</td>
+          </tr>
+          <tr>
+            <td>Yuan chino</td>
+            <td>6.6600</td>
+            <td class="positivo">+0.1%</td>
+          </tr>
+          <tr>
+            <td>Peso mexicano</td>
+            <td>19.7033</td>
+            <td class="negativo">+0.0%</td>
+          </tr>
+          <tr>
+            <td>Real brasileño</td>
+            <td>5.6585</td>
+            <td class="negativo">-0.1%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tabla-wrap">
+      <table>
+        <thead>
+          <tr><th>Indicador</th><th>Cierre</th><th>Var. semanal</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Oro</td>
+            <td>3,783.30</td>
+            <td class="positivo">+3.9%</td>
+          </tr>
+          <tr>
+            <td>WTI</td>
+            <td>83.15</td>
+            <td class="positivo">+0.1%</td>
+          </tr>
+          <tr>
+            <td>Bitcoin</td>
+            <td>45,358.29</td>
+            <td class="negativo">-24.2%</td>
+          </tr>
+          <tr>
+            <td>Tasa 10Y (FRED)</td>
+            <td>5.08%</td>
+            <td class="positivo">+14 pb</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="parrafo lectura">El dólar se fortaleció frente a la mayoría de las majors; la tasa a 10 años subió 14 pb, presionando a los activos de mayor duración.</p>
+  </section>
+
+  <section class="seccion" id="flujos">
+    <div class="num-badge"><span class="barra"></span><span class="num">05</span></div>
+    <h2 class="titulo-seccion">Flujos: institucionales vs. minoristas (proxies)</h2>
+    <div class="barra-fila">
+      <span class="etiqueta">Equiponderado vs. cap-ponderado</span>
+      <span class="pista"><span class="relleno pos" style="width:14.5%;"></span></span>
+      <span class="valor positivo">+0.7%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Small caps vs. large caps</span>
+      <span class="pista"><span class="relleno pos" style="width:16.6%;"></span></span>
+      <span class="valor positivo">+0.8%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Alta beta vs. baja volatilidad</span>
+      <span class="pista"><span class="relleno pos" style="width:100.0%;"></span></span>
+      <span class="valor positivo">+4.6%</span>
+    </div>
+    <div class="barra-fila">
+      <span class="etiqueta">Crédito high-yield vs. Treasuries largos</span>
+      <span class="pista"><span class="relleno pos" style="width:12.9%;"></span></span>
+      <span class="valor positivo">+0.6%</span>
+    </div>
+    <p class="parrafo" style="margin-top:10px;">Volumen de SPY vs. promedio de las 4 semanas previas: <strong class="negativo">-29.5%</strong>.</p>
+    <p class="parrafo">La participación fue amplia y con apetito por beta: el equiponderado superó al índice cap-ponderado y los nombres de alta beta superaron a los defensivos de baja volatilidad.</p>
+  </section>
+
+  <section class="seccion" id="amplitud">
+    <div class="num-badge"><span class="barra"></span><span class="num">06</span></div>
+    <h2 class="titulo-seccion">Amplitud del mercado</h2>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="label">Suben / Bajan / Planos</div>
+        <div class="valor">257 / 200 / 38</div>
+      </div>
+      <div class="stat">
+        <div class="label">Amplitud</div>
+        <div class="valor">52%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Retorno promedio (cías.)</div>
+        <div class="valor positivo">+0.7%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Retorno mediana (cías.)</div>
+        <div class="valor positivo">+0.5%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Sobre EMA 50</div>
+        <div class="valor">62%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Sobre EMA 200</div>
+        <div class="valor">61%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Amplitud media diaria</div>
+        <div class="valor">52%</div>
+      </div>
+    </div>
+    <p class="parrafo">N efectivo: 495 componentes del S&amp;P 500 (retorno del índice: +0.0%).</p>
+    <p class="parrafo lectura">La amplitud fue intermedia, con 52% de los componentes en positivo. La compañía mediana superó al índice, típico de una suba sostenida por la base del mercado. 61% de los componentes con historia suficiente cotiza por encima de su EMA de 200 ruedas.</p>
+  </section>
+
+  <section class="seccion" id="distribucion">
+    <div class="num-badge"><span class="barra"></span><span class="num">07</span></div>
+    <h2 class="titulo-seccion">Distribución de retornos semanales</h2>
+    <div class="histograma">
+      <div class="barra-vert">
+        <div class="conteo">40</div>
+        <div class="columna neg" style="height:34.2px;"></div>
+        <div class="etiqueta">< −5%</div>
+      </div>
+      <div class="barra-vert">
+        <div class="conteo">79</div>
+        <div class="columna neg" style="height:67.5px;"></div>
+        <div class="etiqueta">−5% a −2%</div>
+      </div>
+      <div class="barra-vert">
+        <div class="conteo">96</div>
+        <div class="columna neg" style="height:82.1px;"></div>
+        <div class="etiqueta">−2% a 0%</div>
+      </div>
+      <div class="barra-vert">
+        <div class="conteo">117</div>
+        <div class="columna pos" style="height:100.0px;"></div>
+        <div class="etiqueta">0% a +2%</div>
+      </div>
+      <div class="barra-vert">
+        <div class="conteo">98</div>
+        <div class="columna pos" style="height:83.8px;"></div>
+        <div class="etiqueta">+2% a +5%</div>
+      </div>
+      <div class="barra-vert">
+        <div class="conteo">65</div>
+        <div class="columna pos" style="height:55.6px;"></div>
+        <div class="etiqueta">> +5%</div>
+      </div>
+    </div>
+    <p class="parrafo" style="margin-top:14px;">Distribución sobre 495 compañías.</p>
+    <p class="parrafo lectura">La distribución muestra colas gruesas: una porción relevante de las compañías tuvo movimientos semanales superiores al 5% en cualquier dirección.</p>
+  </section>
+
+  <section class="seccion" id="movers">
+    <div class="num-badge"><span class="barra"></span><span class="num">08</span></div>
+    <h2 class="titulo-seccion">Ganadores y perdedores</h2>
+    <h3 class="subtitulo">Top 10 subas</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Ticker</th><th>Compañía</th><th>Sector</th><th>Var. semanal</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>FTNT</td>
+            <td>Fortinet</td>
+            <td>Information Technology</td>
+            <td class="positivo">+27.8%</td>
+          </tr>
+          <tr>
+            <td>PANW</td>
+            <td>Palo Alto Networks</td>
+            <td>Information Technology</td>
+            <td class="positivo">+27.2%</td>
+          </tr>
+          <tr>
+            <td>CRWD</td>
+            <td>CrowdStrike</td>
+            <td>Information Technology</td>
+            <td class="positivo">+23.1%</td>
+          </tr>
+          <tr>
+            <td>FFIV</td>
+            <td>F5, Inc.</td>
+            <td>Information Technology</td>
+            <td class="positivo">+22.6%</td>
+          </tr>
+          <tr>
+            <td>AKAM</td>
+            <td>Akamai Technologies</td>
+            <td>Information Technology</td>
+            <td class="positivo">+20.1%</td>
+          </tr>
+          <tr>
+            <td>SNDK</td>
+            <td>Sandisk</td>
+            <td>Information Technology</td>
+            <td class="positivo">+20.0%</td>
+          </tr>
+          <tr>
+            <td>BIIB</td>
+            <td>Biogen</td>
+            <td>Health Care</td>
+            <td class="positivo">+14.1%</td>
+          </tr>
+          <tr>
+            <td>CSCO</td>
+            <td>Cisco</td>
+            <td>Information Technology</td>
+            <td class="positivo">+12.8%</td>
+          </tr>
+          <tr>
+            <td>PWR</td>
+            <td>Quanta Services</td>
+            <td>Industrials</td>
+            <td class="positivo">+12.8%</td>
+          </tr>
+          <tr>
+            <td>DDOG</td>
+            <td>Datadog</td>
+            <td>Information Technology</td>
+            <td class="positivo">+12.5%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="subtitulo">Top 10 bajas</h3>
+    <div class="tabla-wrap">
+      <table>
+        <thead><tr><th>Ticker</th><th>Compañía</th><th>Sector</th><th>Var. semanal</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>DXCM</td>
+            <td>Dexcom</td>
+            <td>Health Care</td>
+            <td class="negativo">-14.8%</td>
+          </tr>
+          <tr>
+            <td>COIN</td>
+            <td>Coinbase</td>
+            <td>Financials</td>
+            <td class="negativo">-14.7%</td>
+          </tr>
+          <tr>
+            <td>CPRT</td>
+            <td>Copart</td>
+            <td>Industrials</td>
+            <td class="negativo">-14.5%</td>
+          </tr>
+          <tr>
+            <td>FISV</td>
+            <td>Fiserv</td>
+            <td>Financials</td>
+            <td class="negativo">-12.2%</td>
+          </tr>
+          <tr>
+            <td>LVS</td>
+            <td>Las Vegas Sands</td>
+            <td>Consumer Discretionary</td>
+            <td class="negativo">-11.6%</td>
+          </tr>
+          <tr>
+            <td>HRL</td>
+            <td>Hormel Foods</td>
+            <td>Consumer Staples</td>
+            <td class="negativo">-10.7%</td>
+          </tr>
+          <tr>
+            <td>QCOM</td>
+            <td>Qualcomm</td>
+            <td>Information Technology</td>
+            <td class="negativo">-9.7%</td>
+          </tr>
+          <tr>
+            <td>WSM</td>
+            <td>Williams-Sonoma, Inc.</td>
+            <td>Consumer Discretionary</td>
+            <td class="negativo">-9.2%</td>
+          </tr>
+          <tr>
+            <td>CRM</td>
+            <td>Salesforce</td>
+            <td>Information Technology</td>
+            <td class="negativo">-9.1%</td>
+          </tr>
+          <tr>
+            <td>NOW</td>
+            <td>ServiceNow</td>
+            <td>Information Technology</td>
+            <td class="negativo">-9.0%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="parrafo lectura" style="margin-top:10px;">Entre los extremos de la semana, Information Technology concentró 8 de los 10 mayores avances; Information Technology concentró 3 de las 10 mayores caídas.</p>
+  </section>
+
+  <section class="seccion" id="earnings">
+    <div class="num-badge"><span class="barra"></span><span class="num">09</span></div>
+    <h2 class="titulo-seccion">Temporada de resultados</h2>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="label">Reportes</div>
+        <div class="valor">9</div>
+      </div>
+      <div class="stat">
+        <div class="label">% de beats</div>
+        <div class="valor">67%</div>
+      </div>
+      <div class="stat">
+        <div class="label">Sorpresa media</div>
+        <div class="valor positivo">+1.4%</div>
+      </div>
+    </div>
+    <div class="tabla-wrap">
+      <table>
+        <thead>
+          <tr><th>Fecha</th><th>Ticker</th><th>Compañía</th><th>EPS real</th><th>EPS est.</th><th>Sorpresa</th><th>Reacción</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1 dic 2026</td>
+            <td>CPRT</td>
+            <td>Copart</td>
+            <td>0.37</td>
+            <td>0.40</td>
+            <td class="negativo">-8.6%</td>
+            <td class="negativo">-5.4% (mismo día)</td>
+          </tr>
+          <tr>
+            <td>1 dic 2026</td>
+            <td>MRVL</td>
+            <td>Marvell Technology</td>
+            <td>1.11</td>
+            <td>1.11</td>
+            <td class="negativo">-0.3%</td>
+            <td class="positivo">+6.2% (día sig.)</td>
+          </tr>
+          <tr>
+            <td>1 dic 2026</td>
+            <td>NTAP</td>
+            <td>NetApp</td>
+            <td>2.84</td>
+            <td>2.66</td>
+            <td class="positivo">+6.8%</td>
+            <td class="negativo">-1.0% (día sig.)</td>
+          </tr>
+          <tr>
+            <td>2 dic 2026</td>
+            <td>CRM</td>
+            <td>Salesforce</td>
+            <td>4.14</td>
+            <td>3.47</td>
+            <td class="positivo">+19.2%</td>
+            <td class="negativo">-6.0% (día sig.)</td>
+          </tr>
+          <tr>
+            <td>3 dic 2026</td>
+            <td>DG</td>
+            <td>Dollar General</td>
+            <td>1.49</td>
+            <td>1.46</td>
+            <td class="positivo">+2.3%</td>
+            <td class="positivo">+0.5% (mismo día)</td>
+          </tr>
+          <tr>
+            <td>3 dic 2026</td>
+            <td>HRL</td>
+            <td>Hormel Foods</td>
+            <td>0.33</td>
+            <td>0.38</td>
+            <td class="negativo">-12.2%</td>
+            <td class="negativo">-11.6% (mismo día)</td>
+          </tr>
+          <tr>
+            <td>3 dic 2026</td>
+            <td>KR</td>
+            <td>Kroger</td>
+            <td>1.23</td>
+            <td>1.20</td>
+            <td class="positivo">+2.9%</td>
+            <td class="positivo">+1.2% (mismo día)</td>
+          </tr>
+          <tr>
+            <td>3 dic 2026</td>
+            <td>ULTA</td>
+            <td>Ulta Beauty</td>
+            <td>5.90</td>
+            <td>5.79</td>
+            <td class="positivo">+1.9%</td>
+            <td class="positivo">+3.8% (día sig.)</td>
+          </tr>
+          <tr>
+            <td>3 dic 2026</td>
+            <td>VEEV</td>
+            <td>Veeva Systems</td>
+            <td>2.40</td>
+            <td>2.39</td>
+            <td class="positivo">+0.4%</td>
+            <td class="positivo">+0.9% (día sig.)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="parrafo lectura">Reportaron 9 compañías del S&P 500 en la semana, con 67% superando el estimado de EPS y una sorpresa media de +1.4%.</p>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <div>Semana reportada: 30 nov 2026 — 4 dic 2026</div>
+  <div class="disclaimer">Informe generado automáticamente con datos públicos. No constituye recomendación de inversión.</div>
+</footer>
+</body>
+</html>
